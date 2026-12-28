@@ -1,0 +1,31 @@
+cbo,ocupacao,grupo
+211205,Estatístico,Dados
+211210,Estatístico (estatística aplicada),Dados
+211215,Estatístico teórico,Dados
+211220,Cientista de dados,Dados
+212305,Administrador de banco de dados,Dados
+212205,Engenheiro de aplicativos em computação,Desenvolvimento
+212405,Analista de desenvolvimento de sistemas,Desenvolvimento
+212425,Arquiteto de soluções de TI,Desenvolvimento
+212430,Analista de testes de TI,Desenvolvimento
+317105,Programador de internet,Desenvolvimento
+317110,Programador de sistemas de informação,Desenvolvimento
+317120,Programador de multimídia,Desenvolvimento
+212210,Engenheiro de equipamentos em computação,Infraestrutura e segurança
+212215,Engenheiro de sistemas operacionais em computação,Infraestrutura e segurança
+212310,Administrador de redes,Infraestrutura e segurança
+212315,Administrador de sistemas operacionais,Infraestrutura e segurança
+212320,Administrador em segurança da informação,Infraestrutura e segurança
+212410,Analista de redes e comunicação de dados,Infraestrutura e segurança
+212415,Analista de sistemas de automação,Infraestrutura e segurança
+212420,Analista de suporte computacional,Suporte
+317205,Operador de computador,Suporte
+317210,Técnico de apoio ao usuário (helpdesk),Suporte
+123605,Diretor de serviços de informática,Gestão
+142505,Gerente de rede,Gestão
+142510,Gerente de desenvolvimento de sistemas,Gestão
+142515,Gerente de produção de TI,Gestão
+142520,Gerente de projetos de TI,Gestão
+142525,Gerente de segurança de TI,Gestão
+142530,Gerente de suporte técnico de TI,Gestão
+142535,Tecnólogo em gestão da TI,Gestão

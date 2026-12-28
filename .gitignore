@@ -1,0 +1,13 @@
+# Dados pesados: recriados com src.download e src.extract
+data/raw/
+data/processed/partes/
+# data/processed/painel fica versionado: alimenta o dashboard publicado
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+*.part
+*.tmp
+.claude/
+# Rascunho pessoal
+reports/post_linkedin.md
